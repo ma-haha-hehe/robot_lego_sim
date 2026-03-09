@@ -1,0 +1,2 @@
+[0.267s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'mixin', 'list']
+[0.268s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='mixin', subverb_name='list', verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff8bf20460>, verb_extension=<colcon_mixin.subverb.list.ListMixinSubverb object at 0xffff8bee7dc0>, main=<bound method ListMixinSubverb.main of <colcon_mixin.subverb.list.ListMixinSubverb object at 0xffff8bee7dc0>>, name=None)

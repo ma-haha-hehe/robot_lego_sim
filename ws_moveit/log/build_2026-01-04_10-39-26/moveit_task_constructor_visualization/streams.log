@@ -1,0 +1,227 @@
+[0.102s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization': AMENT_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_MODULE_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/aaa/robot/ws_moveit/src/moveit_task_constructor/visualization -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization
+[0.284s] -- The C compiler identification is GNU 11.4.0
+[0.453s] -- The CXX compiler identification is GNU 11.4.0
+[0.469s] -- Detecting C compiler ABI info
+[0.623s] -- Detecting C compiler ABI info - done
+[0.627s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.627s] -- Detecting C compile features
+[0.628s] -- Detecting C compile features - done
+[0.629s] -- Detecting CXX compiler ABI info
+[0.866s] -- Detecting CXX compiler ABI info - done
+[0.872s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.873s] -- Detecting CXX compile features
+[0.877s] -- Detecting CXX compile features - done
+[0.885s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.106s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.255s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[1.257s] -- Found moveit_common: 2.5.9 (/opt/ros/humble/share/moveit_common/cmake)
+[1.361s] [0mmoveit_task_constructor_visualization: You did not request a specific build type: Choosing 'Release' for maximum performance[0m
+[1.362s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[2.107s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[2.245s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[2.329s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.346s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.363s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.392s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.424s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.568s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.572s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.970s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.003s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.117s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.140s] -- Found Threads: TRUE  
+[3.266s] -- Found rclcpp_lifecycle: 16.0.15 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[3.307s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[3.480s] -- library: /usr/lib/aarch64-linux-gnu/libcurl.so
+[3.561s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.563s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.021s] -- Found moveit_ros_visualization: 2.5.9 (/opt/ros/humble/share/moveit_ros_visualization/cmake)
+[4.021s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread date_time system filesystem 
+[4.041s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[4.111s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[4.146s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[4.192s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[4.325s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[4.326s] -- Found OGRE
+[4.327s] --   static     : OFF
+[4.327s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[4.327s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[4.327s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[4.327s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[4.327s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[4.327s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[4.327s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[4.327s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[4.327s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[4.327s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[4.327s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[4.327s] -- Could not find freeimage library
+[4.365s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11") 
+[4.377s] -- Found OpenGL: /usr/lib/aarch64-linux-gnu/libOpenGL.so   
+[4.779s] -- Found X11: /usr/include   
+[4.782s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so
+[5.108s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so - found
+[5.108s] -- Looking for gethostbyname
+[5.353s] -- Looking for gethostbyname - found
+[5.353s] -- Looking for connect
+[5.446s] -- Looking for connect - found
+[5.446s] -- Looking for remove
+[5.578s] -- Looking for remove - found
+[5.579s] -- Looking for shmat
+[5.799s] -- Looking for shmat - found
+[5.799s] -- Looking for IceConnectionNumber in ICE
+[6.083s] -- Looking for IceConnectionNumber in ICE - found
+[6.122s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[6.288s] -- Found moveit_task_constructor_core: 0.1.3 (/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake)
+[6.434s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[6.435s] -- Checking for module 'yaml-0.1'
+[6.525s] --   Found yaml-0.1, version 0.2.2
+[6.622s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[6.623s] -- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[6.624s] -- Found launch_testing_ament_cmake: 1.0.11 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[6.625s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[6.677s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[6.679s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[6.682s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.682s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[6.682s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[6.731s] -- Found PythonExtra: .so  
+[6.732s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.751s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[6.770s] -- Configuring done
+[7.121s] -- Generating done
+[7.216s] -- Build files have been written to: /home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization
+[7.277s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_MODULE_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/aaa/robot/ws_moveit/src/moveit_task_constructor/visualization -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization
+[7.277s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization': AMENT_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_MODULE_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization -- -j2 -l2
+[7.410s] [  1%] [34m[1mAutomatic MOC for target moveit_task_visualization_tools[0m
+[9.473s] [  1%] Built target moveit_task_visualization_tools_autogen
+[9.595s] [  3%] [34m[1mAutomatic MOC for target motion_planning_tasks_utils[0m
+[10.353s] [  3%] Built target motion_planning_tasks_utils_autogen
+[10.404s] [  4%] [34m[1mAutomatic MOC for target motion_planning_tasks_properties[0m
+[10.550s] [  4%] Built target motion_planning_tasks_properties_autogen
+[10.690s] [  6%] [34m[1mAutomatic MOC for target gtest_main[0m
+[10.811s] [  6%] Built target gtest_main_autogen
+[10.897s] [  7%] [34m[1mAutomatic MOC for target gtest[0m
+[11.091s] [  7%] Built target gtest_autogen
+[11.190s] [  9%] [34m[1mAutomatic MOC for target gmock_main[0m
+[11.351s] [  9%] Built target gmock_main_autogen
+[11.447s] [ 10%] [34m[1mAutomatic MOC for target gmock[0m
+[11.562s] [ 10%] Built target gmock_autogen
+[11.671s] [ 12%] [32mBuilding CXX object visualization_tools/CMakeFiles/moveit_task_visualization_tools.dir/moveit_task_visualization_tools_autogen/mocs_compilation.cpp.o[0m
+[30.160s] [ 13%] [32mBuilding CXX object visualization_tools/CMakeFiles/moveit_task_visualization_tools.dir/src/display_solution.cpp.o[0m
+[58.607s] [ 15%] [32mBuilding CXX object visualization_tools/CMakeFiles/moveit_task_visualization_tools.dir/src/marker_visualization.cpp.o[0m
+[93.484s] [ 16%] [32mBuilding CXX object visualization_tools/CMakeFiles/moveit_task_visualization_tools.dir/src/task_solution_panel.cpp.o[0m
+[100.393s] [ 18%] [32mBuilding CXX object visualization_tools/CMakeFiles/moveit_task_visualization_tools.dir/src/task_solution_visualization.cpp.o[0m
+[134.536s] [ 20%] [32m[1mLinking CXX shared library libmoveit_task_visualization_tools.so[0m
+[142.798s] [ 20%] Built target moveit_task_visualization_tools
+[142.931s] [ 21%] [32mBuilding CXX object motion_planning_tasks/utils/CMakeFiles/motion_planning_tasks_utils.dir/motion_planning_tasks_utils_autogen/mocs_compilation.cpp.o[0m
+[143.063s] [ 23%] [32mBuilding CXX object motion_planning_tasks/utils/CMakeFiles/motion_planning_tasks_utils.dir/flat_merge_proxy_model.cpp.o[0m
+[147.334s] [ 24%] [32mBuilding CXX object motion_planning_tasks/utils/CMakeFiles/motion_planning_tasks_utils.dir/tree_merge_proxy_model.cpp.o[0m
+[150.932s] [ 26%] [32mBuilding CXX object motion_planning_tasks/utils/CMakeFiles/motion_planning_tasks_utils.dir/icon.cpp.o[0m
+[153.141s] [ 27%] [32m[1mLinking CXX shared library libmotion_planning_tasks_utils.so[0m
+[153.725s] [ 27%] Built target motion_planning_tasks_utils
+[153.854s] [ 29%] [32mBuilding CXX object motion_planning_tasks/properties/CMakeFiles/motion_planning_tasks_properties.dir/motion_planning_tasks_properties_autogen/mocs_compilation.cpp.o[0m
+[153.958s] [ 30%] [32mBuilding CXX object motion_planning_tasks/properties/CMakeFiles/motion_planning_tasks_properties.dir/property_factory.cpp.o[0m
+[160.638s] [ 32%] [32mBuilding CXX object motion_planning_tasks/properties/CMakeFiles/motion_planning_tasks_properties.dir/property_from_yaml.cpp.o[0m
+[163.170s] [ 33%] [32m[1mLinking CXX shared library libmotion_planning_tasks_properties.so[0m
+[163.975s] [ 33%] Built target motion_planning_tasks_properties
+[164.056s] [ 35%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.o[0m
+[164.175s] [ 36%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[166.174s] [ 38%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[166.282s] [ 38%] Built target gtest_main
+[166.400s] [ 40%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.o[0m
+[166.526s] [ 41%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[181.582s] [ 43%] [32m[1mLinking CXX static library libgtest.a[0m
+[181.660s] [ 43%] Built target gtest
+[181.703s] [ 44%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/gmock_main_autogen/mocs_compilation.cpp.o[0m
+[181.746s] [ 46%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[183.530s] [ 47%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[183.657s] [ 47%] Built target gmock_main
+[183.738s] [ 49%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/gmock_autogen/mocs_compilation.cpp.o[0m
+[183.802s] [ 50%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc.o[0m
+[198.177s] [ 52%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[205.516s] [ 53%] [32m[1mLinking CXX static library libgmock.a[0m
+[205.640s] [ 53%] Built target gmock
+[205.709s] [ 55%] [34m[1mAutomatic MOC for target motion_planning_tasks_rviz_plugin[0m
+[211.580s] [ 55%] Built target motion_planning_tasks_rviz_plugin_autogen
+[211.608s] [ 56%] [34m[1mAutomatic MOC for target moveit_task_constructor_visualization-test-merge-models[0m
+[211.634s] [ 56%] Built target moveit_task_constructor_visualization-test-merge-models_autogen
+[211.640s] [ 58%] [34m[1mGenerating ui_task_view.h[0m
+[211.698s] [ 60%] [34m[1mAutomatic RCC for resources.qrc[0m
+[211.709s] [ 61%] [34m[1mGenerating ui_global_settings.h[0m
+[211.720s] [ 63%] [34m[1mGenerating ui_task_panel.h[0m
+[211.843s] [ 64%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/motion_planning_tasks_rviz_plugin_autogen/mocs_compilation.cpp.o[0m
+[232.371s] [ 66%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/factory_model.cpp.o[0m
+[235.934s] [ 67%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/icons.cpp.o[0m
+[237.872s] [ 69%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/job_queue.cpp.o[0m
+[243.184s] [ 70%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/local_task_model.cpp.o[0m
+[258.220s] [ 72%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/meta_task_list_model.cpp.o[0m
+[274.911s] [ 73%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/plugin_init.cpp.o[0m
+[287.822s] [ 75%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/remote_task_model.cpp.o[0m
+[320.338s] [ 76%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/task_display.cpp.o[0m
+[361.134s] [ 78%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/task_list_model.cpp.o[0m
+[373.513s] [ 80%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/task_panel.cpp.o[0m
+[387.330s] [ 81%] [32mBuilding CXX object motion_planning_tasks/src/CMakeFiles/motion_planning_tasks_rviz_plugin.dir/motion_planning_tasks_rviz_plugin_autogen/EWIEGA46WW/qrc_resources.cpp.o[0m
+[387.416s] [ 83%] [32m[1mLinking CXX shared library libmotion_planning_tasks_rviz_plugin.so[0m
+[391.824s] [ 83%] Built target motion_planning_tasks_rviz_plugin
+[391.892s] [ 84%] [32mBuilding CXX object motion_planning_tasks/test/CMakeFiles/moveit_task_constructor_visualization-test-merge-models.dir/moveit_task_constructor_visualization-test-merge-models_autogen/mocs_compilation.cpp.o[0m
+[391.924s] [ 86%] [32mBuilding CXX object motion_planning_tasks/test/CMakeFiles/moveit_task_constructor_visualization-test-merge-models.dir/test_merge_models.cpp.o[0m
+[394.852s] [ 87%] [32m[1mLinking CXX executable moveit_task_constructor_visualization-test-merge-models[0m
+[395.183s] [ 87%] Built target moveit_task_constructor_visualization-test-merge-models
+[395.263s] [ 89%] [34m[1mAutomatic MOC for target moveit_task_constructor_visualization-test-solution-models[0m
+[395.290s] [ 89%] Built target moveit_task_constructor_visualization-test-solution-models_autogen
+[395.298s] [ 90%] [34m[1mAutomatic MOC for target moveit_task_constructor_visualization-test-task_model[0m
+[395.316s] [ 90%] Built target moveit_task_constructor_visualization-test-task_model_autogen
+[395.404s] [ 92%] [32mBuilding CXX object motion_planning_tasks/test/CMakeFiles/moveit_task_constructor_visualization-test-solution-models.dir/moveit_task_constructor_visualization-test-solution-models_autogen/mocs_compilation.cpp.o[0m
+[395.479s] [ 93%] [32mBuilding CXX object motion_planning_tasks/test/CMakeFiles/moveit_task_constructor_visualization-test-solution-models.dir/test_solution_models.cpp.o[0m
+[402.387s] [ 95%] [32m[1mLinking CXX executable moveit_task_constructor_visualization-test-solution-models[0m
+[403.078s] [ 95%] Built target moveit_task_constructor_visualization-test-solution-models
+[403.087s] [ 96%] [32mBuilding CXX object motion_planning_tasks/test/CMakeFiles/moveit_task_constructor_visualization-test-task_model.dir/moveit_task_constructor_visualization-test-task_model_autogen/mocs_compilation.cpp.o[0m
+[403.097s] [ 98%] [32mBuilding CXX object motion_planning_tasks/test/CMakeFiles/moveit_task_constructor_visualization-test-task_model.dir/test_task_model.cpp.o[0m
+[410.534s] [100%] [32m[1mLinking CXX executable moveit_task_constructor_visualization-test-task_model[0m
+[411.669s] [100%] Built target moveit_task_constructor_visualization-test-task_model
+[411.756s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_MODULE_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization -- -j2 -l2
+[411.769s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization': AMENT_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_MODULE_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization
+[411.791s] -- Install configuration: "Release"
+[411.799s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/include
+[411.800s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/include/moveit
+[411.800s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/include/moveit/visualization_tools
+[411.800s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/include/moveit/visualization_tools/marker_visualization.h
+[411.800s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/include/moveit/visualization_tools/task_solution_panel.h
+[411.800s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/include/moveit/visualization_tools/task_solution_visualization.h
+[411.800s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/include/moveit/visualization_tools/display_solution.h
+[411.801s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmoveit_task_visualization_tools.so.0.1.3
+[411.801s] -- Set runtime path of "/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmoveit_task_visualization_tools.so.0.1.3" to ""
+[411.801s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmoveit_task_visualization_tools.so
+[411.802s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmotion_planning_tasks_utils.so
+[411.802s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmotion_planning_tasks_properties.so
+[411.803s] -- Set runtime path of "/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmotion_planning_tasks_properties.so" to ""
+[411.803s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmotion_planning_tasks_rviz_plugin.so.0.1.3
+[411.818s] -- Set runtime path of "/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmotion_planning_tasks_rviz_plugin.so.0.1.3" to ""
+[411.818s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib/libmotion_planning_tasks_rviz_plugin.so
+[411.820s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/icons
+[411.820s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/icons/classes
+[411.820s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/icons/classes/Motion Planning Tasks.svg
+[411.821s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/motion_planning_tasks_rviz_plugin_description.xml
+[411.823s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/environment/library_path.sh
+[411.824s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/environment/library_path.dsv
+[411.824s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/ament_index/resource_index/package_run_dependencies/moveit_task_constructor_visualization
+[411.824s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/ament_index/resource_index/parent_prefix_path/moveit_task_constructor_visualization
+[411.826s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/environment/ament_prefix_path.sh
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/environment/ament_prefix_path.dsv
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/environment/path.sh
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/environment/path.dsv
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/local_setup.bash
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/local_setup.sh
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/local_setup.zsh
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/local_setup.dsv
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/package.dsv
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/ament_index/resource_index/packages/moveit_task_constructor_visualization
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/ament_index/resource_index/rviz_common__pluginlib__plugin/moveit_task_constructor_visualization
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/cmake/ament_cmake_export_include_directories-extras.cmake
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/cmake/ament_cmake_export_libraries-extras.cmake
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/cmake/ament_cmake_export_dependencies-extras.cmake
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/cmake/moveit_task_constructor_visualizationConfig.cmake
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/cmake/moveit_task_constructor_visualizationConfig-version.cmake
+[411.827s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/share/moveit_task_constructor_visualization/package.xml
+[411.833s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:${AMENT_PREFIX_PATH} CMAKE_MODULE_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aaa/robot/ws_moveit/build/moveit_task_constructor_visualization

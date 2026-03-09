@@ -1,0 +1,432 @@
+[0.064s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ws_moveit/src/moveit_task_constructor/msgs -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs
+[0.191s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.703s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.825s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.853s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.861s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.904s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.963s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.996s] -- Found moveit_msgs: 2.2.1 (/opt/ros/humble/share/moveit_msgs/cmake)
+[1.675s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.696s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[3.201s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[5.377s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.881s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.927s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[5.963s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.963s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[5.963s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[6.190s] -- Configuring done
+[6.397s] -- Generating done
+[6.429s] -- Build files have been written to: /home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs
+[6.441s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ws_moveit/src/moveit_task_constructor/msgs -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs
+[6.441s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs -- -j2 -l2
+[6.519s] [  0%] Built target moveit_task_constructor_msgs__cpp
+[6.614s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_generator_c[0m
+[6.690s] [ 12%] Built target moveit_task_constructor_msgs__rosidl_generator_c
+[6.776s] [ 12%] Built target ament_cmake_python_copy_moveit_task_constructor_msgs
+[6.789s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_cpp[0m
+[6.849s] [ 24%] Built target moveit_task_constructor_msgs__rosidl_typesupport_cpp
+[6.932s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_c[0m
+[7.018s] [ 36%] Built target moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_c
+[7.066s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[7.134s] [ 47%] Built target moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_cpp
+[7.163s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_introspection_c[0m
+[7.205s] [ 59%] Built target moveit_task_constructor_msgs__rosidl_typesupport_introspection_c
+[7.227s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_c[0m
+[7.252s] [ 71%] Built target moveit_task_constructor_msgs__rosidl_typesupport_c
+[7.311s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_introspection_cpp[0m
+[7.329s] [ 83%] Built target moveit_task_constructor_msgs__rosidl_typesupport_introspection_cpp
+[7.737s] running egg_info
+[7.739s] writing moveit_task_constructor_msgs.egg-info/PKG-INFO
+[7.740s] writing dependency_links to moveit_task_constructor_msgs.egg-info/dependency_links.txt
+[7.740s] writing top-level names to moveit_task_constructor_msgs.egg-info/top_level.txt
+[7.743s] reading manifest file 'moveit_task_constructor_msgs.egg-info/SOURCES.txt'
+[7.756s] writing manifest file 'moveit_task_constructor_msgs.egg-info/SOURCES.txt'
+[7.804s] [ 83%] Built target ament_cmake_python_build_moveit_task_constructor_msgs_egg
+[7.812s] [ 83%] Built target moveit_task_constructor_msgs
+[7.867s] [ 84%] Built target moveit_task_constructor_msgs__py
+[7.893s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_generator_py[0m
+[7.949s] [ 95%] Built target moveit_task_constructor_msgs__rosidl_generator_py
+[7.975s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[8.014s] [ 97%] Built target moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_c__pyext
+[8.046s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[8.088s] [ 99%] Built target moveit_task_constructor_msgs__rosidl_typesupport_introspection_c__pyext
+[8.100s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_msgs__rosidl_typesupport_c__pyext[0m
+[8.137s] [100%] Built target moveit_task_constructor_msgs__rosidl_typesupport_c__pyext
+[8.179s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs -- -j2 -l2
+[8.189s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs
+[8.198s] -- Install configuration: "Release"
+[8.198s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/ament_index/resource_index/rosidl_interfaces/moveit_task_constructor_msgs
+[8.198s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs
+[8.199s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv
+[8.199s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/get_solution.h
+[8.199s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail
+[8.199s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__struct.h
+[8.199s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__type_support.h
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__functions.h
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__functions.c
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__type_support.h
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__functions.c
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__functions.h
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__struct.h
+[8.200s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/execute_task_solution.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/sub_trajectory.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/property.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/sub_solution.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/stage_statistics.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/task_description.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__functions.c
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__functions.c
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__struct.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__type_support.h
+[8.201s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__type_support.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__functions.c
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__functions.c
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__struct.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__functions.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__functions.c
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__functions.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__type_support.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__functions.c
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__struct.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__struct.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__struct.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__type_support.h
+[8.204s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__type_support.h
+[8.205s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__struct.h
+[8.205s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__functions.h
+[8.205s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__functions.h
+[8.205s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__struct.h
+[8.205s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__struct.h
+[8.205s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__functions.c
+[8.205s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__functions.h
+[8.209s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__functions.c
+[8.209s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__type_support.h
+[8.210s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__functions.h
+[8.210s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__functions.h
+[8.210s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__type_support.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__functions.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__type_support.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__type_support.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__functions.c
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__functions.c
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__struct.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__functions.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__type_support.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__struct.h
+[8.211s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__functions.h
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/task_statistics.h
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/solution_info.h
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/rosidl_generator_c__visibility_control.h
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/trajectory_execution_info.h
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/stage_description.h
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/solution.h
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/library_path.sh
+[8.212s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/library_path.dsv
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_generator_c.so
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail
+[8.212s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__rosidl_typesupport_fastrtps_c.h
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_typesupport_fastrtps_c.so
+[8.213s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/get_solution.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__struct.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__traits.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__builder.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__type_support.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/execute_task_solution.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__builder.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__type_support.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__struct.hpp
+[8.214s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__traits.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/sub_solution.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/property.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/trajectory_execution_info.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/stage_description.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/task_statistics.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/sub_trajectory.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/stage_statistics.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/solution_info.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__struct.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__builder.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__traits.hpp
+[8.215s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__builder.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__type_support.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__builder.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__builder.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__struct.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__traits.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__traits.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__struct.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__builder.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__traits.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__type_support.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__struct.hpp
+[8.216s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__type_support.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__type_support.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__traits.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__builder.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__builder.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__struct.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__type_support.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__struct.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__type_support.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__type_support.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__traits.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__builder.hpp
+[8.217s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__builder.hpp
+[8.218s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__traits.hpp
+[8.218s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__struct.hpp
+[8.218s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__traits.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__type_support.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__type_support.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__builder.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__struct.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__traits.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__struct.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__struct.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__traits.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__type_support.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/solution.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/task_description.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__rosidl_typesupport_fastrtps_cpp.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/dds_fastrtps
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__rosidl_typesupport_fastrtps_cpp.hpp
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/dds_fastrtps
+[8.223s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/dds_fastrtps
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__rosidl_typesupport_fastrtps_cpp.hpp
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_typesupport_fastrtps_cpp.so
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__rosidl_typesupport_introspection_c.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__type_support.c
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__rosidl_typesupport_introspection_c.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__type_support.c
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__type_support.c
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__type_support.c
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__rosidl_typesupport_introspection_c.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__type_support.c
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__type_support.c
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__rosidl_typesupport_introspection_c.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__rosidl_typesupport_introspection_c.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__rosidl_typesupport_introspection_c.h
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__type_support.c
+[8.224s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__rosidl_typesupport_introspection_c.h
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__type_support.c
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__rosidl_typesupport_introspection_c.h
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__rosidl_typesupport_introspection_c.h
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__rosidl_typesupport_introspection_c.h
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__type_support.c
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__rosidl_typesupport_introspection_c.h
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__type_support.c
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__rosidl_typesupport_introspection_c.h
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__type_support.c
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__type_support.c
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_typesupport_introspection_c.so
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_typesupport_c.so
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__type_support.cpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/srv/detail/get_solution__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/action/detail/execute_task_solution__type_support.cpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/trajectory_execution_info__type_support.cpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__rosidl_typesupport_introspection_cpp.hpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution_info__type_support.cpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_trajectory__type_support.cpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_description__type_support.cpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/solution__type_support.cpp
+[8.225s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/stage_statistics__type_support.cpp
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_statistics__type_support.cpp
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/sub_solution__type_support.cpp
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/task_description__type_support.cpp
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/include/moveit_task_constructor_msgs/moveit_task_constructor_msgs/msg/detail/property__type_support.cpp
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_typesupport_introspection_cpp.so
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_typesupport_cpp.so
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/pythonpath.sh
+[8.226s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/pythonpath.dsv
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs-0.1.3-py3.10.egg-info
+[8.226s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs-0.1.3-py3.10.egg-info/top_level.txt
+[8.226s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs-0.1.3-py3.10.egg-info/PKG-INFO
+[8.226s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs-0.1.3-py3.10.egg-info/dependency_links.txt
+[8.226s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs-0.1.3-py3.10.egg-info/SOURCES.txt
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/moveit_task_constructor_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/_moveit_task_constructor_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/libmoveit_task_constructor_msgs__rosidl_generator_py.so
+[8.226s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/__init__.py
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/_moveit_task_constructor_msgs_s.ep.rosidl_typesupport_c.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/_moveit_task_constructor_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/moveit_task_constructor_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/srv
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/srv/_get_solution.py
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/srv/__init__.py
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/srv/_get_solution_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/action
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/action/__init__.py
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/action/_execute_task_solution.py
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/action/_execute_task_solution_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_property_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_solution_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_stage_description_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_trajectory_execution_info.py
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_sub_trajectory_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_task_statistics_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_task_description_s.c
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_property.py
+[8.226s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/__init__.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_stage_statistics.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_sub_solution_s.c
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_task_statistics.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_solution.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_trajectory_execution_info_s.c
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_solution_info_s.c
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_task_description.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_sub_solution.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_stage_statistics_s.c
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_stage_description.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_solution_info.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg/_sub_trajectory.py
+[8.227s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/moveit_task_constructor_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[8.241s] Listing '/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs'...
+[8.241s] Compiling '/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/__init__.py'...
+[8.241s] Listing '/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/action'...
+[8.241s] Listing '/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/msg'...
+[8.241s] Listing '/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/srv'...
+[8.260s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/moveit_task_constructor_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[8.260s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/moveit_task_constructor_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages/moveit_task_constructor_msgs/moveit_task_constructor_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib/libmoveit_task_constructor_msgs__rosidl_generator_py.so
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/Property.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/Solution.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/SolutionInfo.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/StageDescription.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/StageStatistics.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/SubSolution.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/SubTrajectory.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/TaskDescription.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/TaskStatistics.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/TrajectoryExecutionInfo.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/srv/GetSolution.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/action/ExecuteTaskSolution.idl
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/Property.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/Solution.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/SolutionInfo.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/StageDescription.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/StageStatistics.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/SubSolution.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/SubTrajectory.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/TaskDescription.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/TaskStatistics.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/msg/TrajectoryExecutionInfo.msg
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/srv/GetSolution.srv
+[8.261s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/srv/GetSolution_Request.msg
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/srv/GetSolution_Response.msg
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/action/ExecuteTaskSolution.action
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/ament_index/resource_index/package_run_dependencies/moveit_task_constructor_msgs
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/ament_index/resource_index/parent_prefix_path/moveit_task_constructor_msgs
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/ament_prefix_path.sh
+[8.262s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/ament_prefix_path.dsv
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/path.sh
+[8.262s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/environment/path.dsv
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/local_setup.bash
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/local_setup.sh
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/local_setup.zsh
+[8.262s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/local_setup.dsv
+[8.262s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.dsv
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/ament_index/resource_index/packages/moveit_task_constructor_msgs
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_generator_cExport.cmake
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_generator_cExport-release.cmake
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[8.262s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_generator_cppExport.cmake
+[8.263s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[8.263s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[8.264s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_introspection_cExport.cmake
+[8.264s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[8.264s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_cExport.cmake
+[8.264s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_cExport-release.cmake
+[8.265s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[8.265s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[8.266s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_cppExport.cmake
+[8.266s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgs__rosidl_typesupport_cppExport-release.cmake
+[8.267s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_generator_pyExport.cmake
+[8.267s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/export_moveit_task_constructor_msgs__rosidl_generator_pyExport-release.cmake
+[8.267s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/rosidl_cmake-extras.cmake
+[8.267s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.267s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.268s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[8.268s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[8.268s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[8.268s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[8.268s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgsConfig.cmake
+[8.270s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake/moveit_task_constructor_msgsConfig-version.cmake
+[8.270s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/package.xml
+[8.280s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/ws_moveit/build/moveit_task_constructor_msgs

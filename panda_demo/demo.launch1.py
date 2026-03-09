@@ -4,14 +4,11 @@ from launch.actions import DeclareLaunchArgument
 from launch.substitutions import LaunchConfiguration
 from launch.conditions import IfCondition, UnlessCondition
 from launch_ros.actions import Node
-from launch.actions import ExecuteProcess
 from ament_index_python.packages import get_package_share_directory
 from moveit_configs_utils import MoveItConfigsBuilder
 
 
 def generate_launch_description():
-
-    # Command-line arguments
     tutorial_arg = DeclareLaunchArgument(
         "rviz_tutorial", default_value="False", description="Tutorial flag"
     )
@@ -23,44 +20,23 @@ def generate_launch_description():
     ros2_control_hardware_type = DeclareLaunchArgument(
         "ros2_control_hardware_type",
         default_value="mock_components",
-        description="ROS2 control hardware interface type to use for the launch file -- possible values: [mock_components, isaac]",
+        description="Not used here (bridge provides action controllers).",
     )
 
-    # ====================================================================
-    # 1. 定义初始位姿 (修改这里的数值可以改变启动姿态)
-    # ====================================================================
-    initial_positions = {
-        "initial_positions": {
-            "panda_joint1": 0.0,
-            "panda_joint2": -0.785,
-            "panda_joint3": 0.0,
-            "panda_joint4": -2.356,
-            "panda_joint5": 0.0,
-            "panda_joint6": 1.571,
-            "panda_joint7": 0.785,
-        }
-    }
-    # ====================================================================
-
+    # MoveIt config（你原本就有）
     moveit_config = (
         MoveItConfigsBuilder("moveit_resources_panda")
         .robot_description(
             file_path="config/panda.urdf.xacro",
-            mappings={
-                "ros2_control_hardware_type": LaunchConfiguration(
-                    "ros2_control_hardware_type"
-                )
-            },
+            mappings={"ros2_control_hardware_type": LaunchConfiguration("ros2_control_hardware_type")},
         )
         .robot_description_semantic(file_path="config/panda.srdf")
         .trajectory_execution(file_path="config/gripper_moveit_controllers.yaml")
-        .planning_pipelines(
-            pipelines=["ompl", "chomp", "pilz_industrial_motion_planner"]
-        )
+        .planning_pipelines(pipelines=["ompl", "chomp", "pilz_industrial_motion_planner"])
         .to_moveit_configs()
     )
 
-    # Start the actual move_group node/action server
+    # move_group
     move_group_node = Node(
         package="moveit_ros_move_group",
         executable="move_group",
@@ -69,9 +45,10 @@ def generate_launch_description():
         arguments=["--ros-args", "--log-level", "info"],
     )
 
+    # 你的 pick node（C++）
     pick_node = Node(
-        package="panda_pick",                 # 保持你原有的包名
-        executable="pick_and_place_node",     # 保持你原有的节点名
+        package="panda_pick",
+        executable="pick_and_place_node",
         output="screen",
         parameters=[moveit_config.to_dict()],
     )
@@ -83,7 +60,7 @@ def generate_launch_description():
     )
     rviz_full_config = os.path.join(rviz_base, "moveit.rviz")
     rviz_empty_config = os.path.join(rviz_base, "moveit_empty.rviz")
-    
+
     rviz_node_tutorial = Node(
         package="rviz2",
         executable="rviz2",
@@ -98,7 +75,7 @@ def generate_launch_description():
         ],
         condition=IfCondition(tutorial_mode),
     )
-    
+
     rviz_node = Node(
         package="rviz2",
         executable="rviz2",
@@ -111,11 +88,10 @@ def generate_launch_description():
             moveit_config.planning_pipelines,
             moveit_config.robot_description_kinematics,
         ],
-        # 修正：这里应该是 UnlessCondition，否则 tutorial_mode 为 False 时可能两个 RViz 都不启动或者报错
-        condition=UnlessCondition(tutorial_mode), 
+        condition=UnlessCondition(tutorial_mode),
     )
 
-    # Static TF
+    # world -> panda_link0
     static_tf_node = Node(
         package="tf2_ros",
         executable="static_transform_publisher",
@@ -124,7 +100,7 @@ def generate_launch_description():
         arguments=["0.0", "0.0", "0.0", "0.0", "0.0", "0.0", "world", "panda_link0"],
     )
 
-    # Publish TF
+    # robot_state_publisher：它会用 /joint_states 算 TF（/joint_states 来自 bridge）
     robot_state_publisher = Node(
         package="robot_state_publisher",
         executable="robot_state_publisher",
@@ -133,61 +109,11 @@ def generate_launch_description():
         parameters=[moveit_config.robot_description],
     )
 
-    # ros2_control using FakeSystem as hardware
-    ros2_controllers_path = os.path.join(
-        get_package_share_directory("moveit_resources_panda_moveit_config"),
-        "config",
-        "ros2_controllers.yaml",
-    )
-    
-    # ====================================================================
-    # 2. 将 initial_positions 传入 ros2_control_node
-    # ====================================================================
-    ros2_control_node = Node(
-        package="controller_manager",
-        executable="ros2_control_node",
-        # 关键修改：加入了 initial_positions
-        parameters=[ros2_controllers_path, initial_positions],
-        remappings=[
-            ("/controller_manager/robot_description", "/robot_description"),
-        ],
+    # 关键：启动 MuJoCo bridge（提供 action + 发布 joint_states）
+    bridge_node = Node(
+        package="panda_pick",          # 你放 bridge 的包
+        executable="bridge_mujoco",    # 你给它的可执行名（下面我会说怎么装）
         output="screen",
-    )
-
-    joint_state_broadcaster_spawner = Node(
-        package="controller_manager",
-        executable="spawner",
-        arguments=[
-            "joint_state_broadcaster",
-            "--controller-manager",
-            "/controller_manager",
-        ],
-    )
-
-    panda_arm_controller_spawner = Node(
-        package="controller_manager",
-        executable="spawner",
-        arguments=["panda_arm_controller", "-c", "/controller_manager"],
-    )
-
-    panda_hand_controller_spawner = Node(
-        package="controller_manager",
-        executable="spawner",
-        arguments=["panda_hand_controller", "-c", "/controller_manager"],
-    )
-
-    # Warehouse mongodb server
-    db_config = LaunchConfiguration("db")
-    mongodb_server_node = Node(
-        package="warehouse_ros_mongo",
-        executable="mongo_wrapper_ros.py",
-        parameters=[
-            {"warehouse_port": 33829},
-            {"warehouse_host": "localhost"},
-            {"warehouse_plugin": "warehouse_ros_mongo::MongoDatabaseConnection"},
-        ],
-        output="screen",
-        condition=IfCondition(db_config),
     )
 
     return LaunchDescription(
@@ -195,16 +121,12 @@ def generate_launch_description():
             tutorial_arg,
             db_arg,
             ros2_control_hardware_type,
-            rviz_node,
-            rviz_node_tutorial,
             static_tf_node,
             robot_state_publisher,
             move_group_node,
-            ros2_control_node,
-            joint_state_broadcaster_spawner,
-            panda_arm_controller_spawner,
-            panda_hand_controller_spawner,
-            mongodb_server_node,
+            rviz_node,
+            rviz_node_tutorial,
+            bridge_node,
             pick_node,
         ]
     )

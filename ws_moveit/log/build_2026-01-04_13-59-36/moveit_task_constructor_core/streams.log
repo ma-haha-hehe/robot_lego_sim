@@ -1,0 +1,255 @@
+[0.099s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_core': CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/aaa/robot/ws_moveit/src/moveit_task_constructor/core -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core
+[0.123s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.268s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.408s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[0.409s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.446s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.451s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.460s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.476s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.492s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.542s] -- Found moveit_common: 2.5.9 (/opt/ros/humble/share/moveit_common/cmake)
+[0.647s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[0.668s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.688s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.703s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.704s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.764s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.791s] -- Found rclcpp_lifecycle: 16.0.15 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.806s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.867s] -- library: /usr/lib/aarch64-linux-gnu/libcurl.so
+[0.939s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.169s] -- Found moveit_ros_planning: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning/cmake)
+[1.173s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[1.189s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[1.192s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[1.203s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[1.218s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[1.320s] -- Found moveit_task_constructor_msgs: 0.1.3 (/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/share/moveit_task_constructor_msgs/cmake)
+[1.349s] -- Found py_binding_tools: 2.0.1 (/opt/ros/humble/share/py_binding_tools/cmake)
+[1.352s] -- Found rviz_marker_tools: 0.1.3 (/home/aaa/robot/ws_moveit/install/rviz_marker_tools/share/rviz_marker_tools/cmake)
+[1.447s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter Development Development.Module Development.Embed 
+[1.454s] -- pybind11 v2.13.0 dev1
+[1.468s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.10.12") 
+[1.485s] -- Found ament_cmake_pytest: 1.3.12 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[1.486s] -- Found launch_testing_ament_cmake: 1.0.11 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[1.486s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.503s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.504s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.504s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.504s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[1.797s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[1.798s] -- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[1.798s] -- Found launch_testing_ament_cmake: 1.0.11 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[1.798s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.829s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.829s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.829s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[1.830s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[1.833s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[1.862s] -- Configuring done
+[2.269s] -- Generating done
+[2.327s] -- Build files have been written to: /home/aaa/robot/ws_moveit/build/moveit_task_constructor_core
+[2.343s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_core' returned '0': CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/aaa/robot/ws_moveit/src/moveit_task_constructor/core -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core
+[2.343s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_core': CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/aaa/robot/ws_moveit/build/moveit_task_constructor_core -- -j2 -l2
+[2.409s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core[0m
+[2.415s] [  0%] Built target ament_cmake_python_copy_moveit
+[2.469s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[2.515s] [  2%] Built target gtest_main
+[2.518s] [ 21%] Built target moveit_task_constructor_core
+[2.547s] [35m[1mConsolidate compiler generated dependencies of target gmock_main[0m
+[2.549s] [35m[1mConsolidate compiler generated dependencies of target gmock[0m
+[2.596s] [ 23%] Built target gmock_main
+[2.605s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[2.613s] [ 27%] Built target gtest
+[2.616s] [ 29%] Built target gmock
+[2.678s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core_stages[0m
+[2.819s] [ 50%] Built target moveit_task_constructor_core_stages
+[2.854s] [35m[1mConsolidate compiler generated dependencies of target gtest_utils[0m
+[2.871s] running egg_info
+[2.872s] writing moveit.egg-info/PKG-INFO
+[2.872s] writing dependency_links to moveit.egg-info/dependency_links.txt
+[2.872s] writing top-level names to moveit.egg-info/top_level.txt
+[2.876s] reading manifest file 'moveit.egg-info/SOURCES.txt'
+[2.876s] writing manifest file 'moveit.egg-info/SOURCES.txt'
+[2.897s] [ 55%] Built target gtest_utils
+[2.901s] [ 55%] Built target ament_cmake_python_build_moveit_egg
+[2.908s] [35m[1mConsolidate compiler generated dependencies of target pick_ur5[0m
+[2.922s] [35m[1mConsolidate compiler generated dependencies of target pick_pr2[0m
+[2.937s] [ 57%] Built target pick_ur5
+[2.941s] [ 60%] Built target pick_pr2
+[2.951s] [35m[1mConsolidate compiler generated dependencies of target pick_pa10[0m
+[2.969s] [ 62%] Built target pick_pa10
+[2.974s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core_stage_plugins[0m
+[2.991s] [35m[1mConsolidate compiler generated dependencies of target pymoveit_mtc[0m
+[3.004s] [ 64%] Built target moveit_task_constructor_core_stage_plugins
+[3.044s] [ 71%] Built target pymoveit_mtc
+[3.082s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-mockups[0m
+[3.108s] [ 74%] Built target moveit_task_constructor_core-test-mockups
+[3.200s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-stage[0m
+[3.225s] [ 76%] Built target moveit_task_constructor_core-test-stage
+[3.232s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-container[0m
+[3.268s] [ 78%] Built target moveit_task_constructor_core-test-container
+[3.277s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-serial[0m
+[3.308s] [ 81%] Built target moveit_task_constructor_core-test-serial
+[3.317s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-pruning[0m
+[3.337s] [ 83%] Built target moveit_task_constructor_core-test-pruning
+[3.343s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-properties[0m
+[3.352s] [ 85%] Built target moveit_task_constructor_core-test-properties
+[3.365s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-cost-terms[0m
+[3.382s] [ 88%] Built target moveit_task_constructor_core-test-cost-terms
+[3.388s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-fallback[0m
+[3.439s] [ 90%] Built target moveit_task_constructor_core-test-fallback
+[3.473s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-cost-queue[0m
+[3.509s] [ 92%] Built target moveit_task_constructor_core-test-cost-queue
+[3.531s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-interface-state[0m
+[3.587s] [ 95%] Built target moveit_task_constructor_core-test-interface-state
+[3.614s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-move-to[0m
+[3.650s] [ 97%] Built target moveit_task_constructor_core-test-move-to
+[3.658s] [35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-move-relative[0m
+[3.698s] [100%] Built target moveit_task_constructor_core-test-move-relative
+[3.708s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_core' returned '0': CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/aaa/robot/ws_moveit/build/moveit_task_constructor_core -- -j2 -l2
+[3.709s] Invoking command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_core': CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/aaa/robot/ws_moveit/build/moveit_task_constructor_core
+[3.712s] -- Install configuration: "Release"
+[3.713s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core_stages.so
+[3.713s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core_stage_plugins.so
+[3.713s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core.so
+[3.713s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/pythonpath.sh
+[3.714s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/pythonpath.dsv
+[3.714s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info
+[3.714s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/top_level.txt
+[3.714s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/PKG-INFO
+[3.714s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/dependency_links.txt
+[3.714s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/SOURCES.txt
+[3.714s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit
+[3.714s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor
+[3.714s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor/__init__.py
+[3.714s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor/core.py
+[3.714s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor/stages.py
+[3.714s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/__init__.py
+[3.757s] Listing '/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit'...
+[3.757s] Listing '/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor'...
+[3.771s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/cast.h
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/trampoline_self_life_support.h
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/attr.h
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/embed.h
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/numpy.h
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/stl
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/stl/filesystem.h
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/typing.h
+[3.772s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen/matrix.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen/tensor.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen/common.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/pybind11.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/type_caster_pyobject_ptr.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/buffer_info.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/complex.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/iostream.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/common.h
+[3.773s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/pytypes.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/options.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/dynamic_raw_ptr_cast_if_possible.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/type_caster_base.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/smart_holder_poc.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/init.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/internals.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/typeid.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/class.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/smart_holder_sfinae_hooks_only.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/common.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/smart_holder_type_casters.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/type_caster_odr_guard.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/descr.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/functional.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/stl.h
+[3.774s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/gil_safe_call_once.h
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/stl_bind.h
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/chrono.h
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eval.h
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/gil.h
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/operators.h
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/smart_holder.h
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Config.cmake
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11ConfigVersion.cmake
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/FindPythonLibsNew.cmake
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Common.cmake
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Tools.cmake
+[3.775s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11NewTools.cmake
+[3.776s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Targets.cmake
+[3.776s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/pkgconfig/pybind11.pc
+[3.776s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/pymoveit_mtc.cpython-310-aarch64-linux-gnu.so
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/task_constructor
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/task_constructor/properties.h
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/container.h
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/marker_tools.h
+[3.777s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/planner_interface.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/pipeline_planner.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/multi_planner.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/joint_interpolation.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/cartesian_path.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/merge.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/type_traits.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/utils.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_grasp_pose.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/pick.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/noop.h
+[3.778s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/current_state.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/fix_collision_objects.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/fixed_state.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_random_pose.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_pose.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/move_to.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_place_pose.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/connect.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/modify_planning_scene.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/predicate_filter.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/compute_ik.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/fixed_cartesian_poses.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/move_relative.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/passthrough.h
+[3.779s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/simple_grasp.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/properties.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/task.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/introspection.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/cost_terms.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/storage.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stage.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/cost_queue.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/moveit_compat.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/trajectory_execution_info.h
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/motion_planning_stages_plugin_description.xml
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/library_path.sh
+[3.780s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/library_path.dsv
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/package_run_dependencies/moveit_task_constructor_core
+[3.780s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/parent_prefix_path/moveit_task_constructor_core
+[3.780s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/ament_prefix_path.sh
+[3.780s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/ament_prefix_path.dsv
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/path.sh
+[3.781s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/path.dsv
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.bash
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.sh
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.zsh
+[3.781s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.dsv
+[3.781s] -- Installing: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.dsv
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/packages/moveit_task_constructor_core
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/moveit_task_constructor_core__pluginlib__plugin/moveit_task_constructor_core
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreTargetsExport.cmake
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreTargetsExport-release.cmake
+[3.781s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/ament_cmake_export_targets-extras.cmake
+[3.782s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.782s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreConfig.cmake
+[3.782s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreConfig-version.cmake
+[3.782s] -- Up-to-date: /home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.xml
+[3.787s] Invoked command in '/home/aaa/robot/ws_moveit/build/moveit_task_constructor_core' returned '0': CMAKE_PREFIX_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/ws_moveit/install/rviz_marker_tools/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_visualization/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_demo/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_capabilities/lib:/home/aaa/robot/ws_moveit/install/moveit_task_constructor_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/aaa/robot/ws_moveit/build/moveit_task_constructor_core
